@@ -126,7 +126,7 @@ impl<A: BindingAlgebra> ResonatorRetriever<A> {
     /// for the exact mapping.
     ///
     /// If this retriever already holds a built resonator, it is discarded so
-    /// the next [`cleanup`](Retriever::cleanup) rebuilds from the codebook
+    /// the next `cleanup` rebuilds from the codebook
     /// using the new config (a pre-built resonator bakes the old config in).
     #[must_use]
     pub fn with_temperature(mut self, temperature: &super::Temperature) -> Self {

@@ -174,13 +174,13 @@ impl Temperature {
     /// The mapping is:
     /// - [`Temperature::Soft`] → `initial_beta = final_beta = 1.0` (no anneal).
     /// - [`Temperature::Hard`] → both betas very large (winner-take-all).
-    /// - [`Temperature::Beta`](`Temperature::Beta`) → both betas `b` (fixed sharpness).
+    /// - `Temperature::Beta` → both betas `b` (fixed sharpness).
     /// - [`Temperature::Annealed { start, end, steps }`] →
     ///   `initial_beta = start`, `final_beta = end`, `max_iterations = steps`
     ///   (annealed cleanup, the value a noisy microwave backend relies on).
     ///
     /// This is the seam that lets a
-    /// [`ResonatorRetriever`](crate::retrieval::ResonatorRetriever) be
+    /// `ResonatorRetriever` be
     /// configured from a `Temperature` rather than raw beta floats.
     #[must_use]
     pub fn to_resonator_config(&self) -> amari_holographic::ResonatorConfig {

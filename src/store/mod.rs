@@ -4,9 +4,9 @@
 //!
 //! This module provides various store implementations for holographic memory:
 //!
-//! - [`DenseTrace`](crate::store::DenseTrace): The fundamental trace representation
-//! - [`SimpleStore`](crate::store::SimpleStore): Single-trace store for simple use cases
-//! - [`ShardedStore`](crate::store::ShardedStore): Hash-sharded store for larger capacity
+//! - `DenseTrace`: The fundamental trace representation
+//! - `SimpleStore`: Single-trace store for simple use cases
+//! - `ShardedStore`: Hash-sharded store for larger capacity
 
 mod sharded;
 mod simple;
