@@ -88,7 +88,7 @@ impl AttributionResult {
 /// algebra.
 ///
 /// Register stored bindings via [`register`](Self::register), then call
-/// [`compute`](Self::compute) with the query and retrieval result to obtain an
+/// `compute` with the query and retrieval result to obtain an
 /// [`AttributionResult`].
 ///
 /// # Examples
@@ -232,7 +232,7 @@ impl<A: BindingAlgebra> Attribution<A> {
     /// the binding algebra.
     ///
     /// This is the *exact* attribution path, distinct from the similarity
-    /// heuristic [`compute`](Self::compute). For each registered binding
+    /// heuristic `compute`. For each registered binding
     /// `bᵢ = keyᵢ ⊛ valueᵢ`, the retrieved contribution is
     /// `rᵢ = query⁻¹ ⊛ bᵢ`. These `rᵢ` are the forward-mode Jacobian columns
     /// `∂result/∂(presenceᵢ)` — i.e. how the retrieved superposition responds

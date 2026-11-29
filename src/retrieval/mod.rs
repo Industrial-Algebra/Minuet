@@ -5,10 +5,10 @@
 //! This module provides strategies for cleaning up and interpreting
 //! raw retrieval results from holographic memory.
 //!
-//! - [`DirectRetriever`](crate::retrieval::DirectRetriever): Returns raw results without cleanup
-//! - [`ResonatorRetriever`](crate::retrieval::ResonatorRetriever): Uses resonator network for cleanup
-//! - [`Temperature`](crate::retrieval::Temperature) / [`TemperatureSchedule`](crate::retrieval::TemperatureSchedule): Annealed cleanup schedules (restored WS 2)
-//! - [`Attribution`](crate::retrieval::Attribution): Provenance tracking over `BindingAlgebra` (restored WS 3)
+//! - `DirectRetriever`: Returns raw results without cleanup
+//! - `ResonatorRetriever`: Uses resonator network for cleanup
+//! - `Temperature` / `TemperatureSchedule`: Annealed cleanup schedules (restored WS 2)
+//! - `Attribution`: Provenance tracking over `BindingAlgebra` (restored WS 3)
 
 mod attribution;
 mod direct;

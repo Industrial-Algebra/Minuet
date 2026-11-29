@@ -21,7 +21,7 @@ use super::DenseTrace;
 ///
 /// This is the minimal useful implementation — good for learning,
 /// prototyping, and small-scale use. For production, consider
-/// [`ShardedStore`](super::ShardedStore).
+/// `ShardedStore`.
 ///
 /// # Example
 ///
